@@ -1,4 +1,4 @@
-- Left side all links blocks(VISIT, EXHIBITIONS, LEARN, and so on...), those all are coming from WP menus.
+- All links blocks(VISIT, EXHIBITIONS, LEARN, and so on...), those all are coming from WP menus, below are the steps to set up that.
 
 ### Steps to set up those menus
 1. Create a menu in the wp-admin menu area.
