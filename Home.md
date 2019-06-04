@@ -19,3 +19,9 @@
 
 ### Image Blocks(3rd block on HP)
 - Those all 4 posts are coming from - `homecontent` CPT, you can find that CPT menu in WP-Admin called `Home Content Blocks`
+**NOTE:** Those all 4 posts are displayed there based on `Home Content Block Location` setting in `homecontent` CPT post edit screen.
+
+### Slider Block
+- That slider posts are coming from - `homeslideshow` CPT, you can find that CPT menu in WP-Admin called `Home Slideshow Items`
+**NOTE:** Displaying latest 20 posts from that CPT.
+
