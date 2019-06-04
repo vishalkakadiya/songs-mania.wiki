@@ -24,4 +24,3 @@
 ### Slider Block
 - That slider posts are coming from - `homeslideshow` CPT, you can find that CPT menu in WP-Admin called `Home Slideshow Items`
 **NOTE:** Displaying latest 20 posts from that CPT.
-
